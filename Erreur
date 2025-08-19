@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Erreur - Paiement StarPass</title>
+  <style>
+    body {
+      background-color: #f8d7da;
+      color: #721c24;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    .box {
+      background: #f5c6cb;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h1>❌ Erreur de validation</h1>
+    <p>Le code que vous avez saisi est invalide ou expiré.</p>
+    <p><a href="index.html">👉 Réessayer le paiement</a></p>
+  </div>
+</body>
+</html>
